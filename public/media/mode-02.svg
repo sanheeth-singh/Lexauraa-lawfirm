@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+                    <!-- Deep Emerald Back Shadow Layer -->
+                    <rect x="34" y="34" width="84" height="84" rx="26" fill="#128C7E"></rect>
+                    <!-- Vibrant Green Front Bubble -->
+                    <path d="M26 68C26 44.804 44.804 26 68 26H76C99.196 26 118 44.804 118 68V76C118 99.196 99.196 118 76 118H32L24 124L27.5 104C26.52 95.3 26 85.8 26 76V68Z" fill="#25D366"></path>
+                    <!-- Crisp White Video Camera Icon Inside -->
+                    <rect x="46" y="54" width="34" height="28" rx="6" fill="#FFFFFF"></rect>
+                    <path d="M84 62L98 54V82L84 74V62Z" fill="#E8FFF1"></path>
+                    <circle cx="56" cy="64" r="4" fill="#168A47"></circle>
+                  </svg>

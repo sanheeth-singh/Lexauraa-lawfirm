@@ -1,0 +1,65 @@
+.not-found {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+  padding: 16px;
+  background: var(--ivory);
+  background-image: linear-gradient(to right, #cbc6ba59 1px, transparent 1px),
+    linear-gradient(to bottom, #cbc6ba59 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: center;
+}
+
+.not-found-ring { display: none; position: absolute; bottom: -112px; right: -112px; width: 384px; height: 384px; opacity: .1; pointer-events: none; user-select: none; }
+.not-found-card {
+  position: relative; display: flex; flex-direction: column; align-items: center; gap: 16px;
+  width: min(100%, 512px); padding: 24px; text-align: center;
+  background: var(--paper); border: 1px solid var(--border); border-radius: 2px; box-shadow: 0 1px 2px #0000000d;
+}
+.not-found-corners {
+  position: absolute; inset: 8px; pointer-events: none; color: #2a252966;
+  background: linear-gradient(currentColor,currentColor) top left / 12px 1px,
+    linear-gradient(currentColor,currentColor) top left / 1px 12px,
+    linear-gradient(currentColor,currentColor) top right / 12px 1px,
+    linear-gradient(currentColor,currentColor) top right / 1px 12px,
+    linear-gradient(currentColor,currentColor) bottom left / 12px 1px,
+    linear-gradient(currentColor,currentColor) bottom left / 1px 12px,
+    linear-gradient(currentColor,currentColor) bottom right / 12px 1px,
+    linear-gradient(currentColor,currentColor) bottom right / 1px 12px;
+  background-repeat: no-repeat;
+}
+.not-found-docket {
+  display: inline-flex; align-items: center; gap: 8px; padding: 4px 16px;
+  background: var(--stone); border: 1px solid var(--border); border-radius: 2px;
+  font: 600 13px/18px var(--mono); letter-spacing: .8px;
+}
+.not-found-docket .status-dot { width: 8px; height: 8px; flex-basis: 8px; }
+.not-found-heading { display: grid; justify-items: center; gap: 4px; color: #000; }
+.not-found-emblem {
+  width: 40px; height: 40px; margin-bottom: 4px; display: grid; place-items: center;
+  background: var(--ivory); border: 1px solid var(--border); border-radius: 50%; color: var(--ink);
+}
+.not-found-emblem .home-icon { font-size: 20px; }
+.not-found-number { font: 600 32px/1 var(--serif); letter-spacing: -.5px; font-variant-numeric: tabular-nums; }
+.not-found-card h1 { font-size: 28px; line-height: 34px; letter-spacing: -.25px; }
+.not-found-explanation { max-width: 448px; color: #4b4549; font-size: 15px; line-height: 24px; text-wrap: pretty; }
+.not-found-action { padding-top: 4px; }
+.not-found-action .button { min-height: 0; gap: 4px; padding: 8px 32px; border-radius: 2px; font: 700 14px/20px var(--sans); letter-spacing: .25px; }
+.not-found-action .home-icon { color: var(--coral); }
+.not-found-action .button:focus-visible { outline-color: var(--coral); }
+
+@media (min-width: 640px) {
+  .not-found, .not-found-card { padding: 32px; }
+  .not-found-card { gap: 24px; }
+  .not-found-emblem { width: 48px; height: 48px; }
+  .not-found-emblem .home-icon { font-size: 24px; }
+  .not-found-number { font-size: 56px; letter-spacing: -.75px; }
+}
+@media (min-width: 768px) { .not-found-ring { display: block; } }
+@media (min-width: 1024px) {
+  .not-found-card { padding: 48px; }
+  .not-found-card h1 { font-size: 40px; line-height: 46px; letter-spacing: -.5px; }
+}

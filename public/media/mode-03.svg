@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+                    <!-- Warm Coral Backdrop Tile -->
+                    <rect x="34" y="34" width="84" height="84" rx="24" fill="#F95C4B"></rect>
+                    <rect x="40" y="40" width="72" height="72" rx="20" fill="#E34636"></rect>
+                    <!-- Signal Arcs in Warm Amber -->
+                    <path d="M76 48C86 48 94 56 94 66" stroke="#F6C453" stroke-width="5" stroke-linecap="round"></path>
+                    <path d="M76 58C80.5 58 84 61.5 84 66" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"></path>
+                    <!-- Crisp White Handset -->
+                    <path d="M92.5 84.2C88.8 84.2 85.2 83.6 81.9 82.5C80.8 82.1 79.6 82.4 78.8 83.2L73.5 88.5C65.2 84.3 58.3 77.4 54.1 69.1L59.4 63.8C60.2 63 60.5 61.8 60.1 60.7C59 57.4 58.4 53.8 58.4 50.1C58.4 48.4 57 47 55.3 47H46.1C44.4 47 43 48.4 43 50.1C43 78.8 66.2 102 94.9 102C96.6 102 98 100.6 98 98.9V89.7C98 88 96.6 86.6 94.9 86.6" fill="#FFFFFF"></path>
+                  </svg>

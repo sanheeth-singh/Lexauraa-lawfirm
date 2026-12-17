@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 140" fill="none">
+                    <!-- Warm Amber Base Pedestal -->
+                    <rect x="22" y="108" width="98" height="16" rx="4" fill="#D99B26"></rect>
+                    <rect x="28" y="98" width="86" height="12" rx="3" fill="#E8B443"></rect>
+                    <!-- Classical Columns Body -->
+                    <rect x="34" y="54" width="74" height="46" rx="3" fill="#232120"></rect>
+                    <rect x="42" y="58" width="10" height="38" rx="2" fill="#F4F3EE"></rect>
+                    <rect x="66" y="58" width="10" height="38" rx="2" fill="#F4F3EE"></rect>
+                    <rect x="90" y="58" width="10" height="38" rx="2" fill="#F4F3EE"></rect>
+                    <!-- Coral-Terracotta Pediment Roof -->
+                    <path d="M24 54L71 22L118 54H24Z" fill="#F95C4B"></path>
+                    <path d="M36 52L71 29L106 52H36Z" fill="#E04332"></path>
+                    <circle cx="71" cy="43" r="5" fill="#F6C453"></circle>
+                  </svg>
