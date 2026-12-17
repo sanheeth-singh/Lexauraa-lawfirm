@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { publicAsset } from '../lib/paths';
 import Link from 'next/link';
 import { Clock3, Mail, MapPin, Phone } from 'lucide-react';
 import { advocates, firm, navigation } from '../lib/site';
@@ -49,7 +50,7 @@ export function AdvocateRoster({ carousel = false }) {
               <polygon points="0,78 400,20 400,112 0,112" fill="#232120" />
               <polygon points="0,78 400,20 400,28 0,86" fill="#F95C4B" />
             </svg>
-            <Image src={advocate.image} alt={`Portrait of ${advocate.name}`} width={382} height={512} sizes="192px" />
+            <Image src={publicAsset(advocate.image)} alt={`Portrait of ${advocate.name}`} width={382} height={512} sizes="192px" />
             <span className="portrait-location eyebrow"><span className="status-dot" /> Jalna</span>
           </article>
         );

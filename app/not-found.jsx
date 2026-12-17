@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { publicAsset } from '../lib/paths';
 import Link from 'next/link';
 import { HomeIcon } from '../components/home-icon';
 import { HomeWords } from '../components/home-words';
@@ -13,7 +14,7 @@ export const metadata = {
 export default function NotFound() {
   return (
     <PageEffects as="main" className="not-found">
-      <Image className="not-found-ring" src="/media/justice-ring.svg" alt="" width={384} height={384} aria-hidden="true" />
+      <Image className="not-found-ring" src={publicAsset('/media/justice-ring.svg')} alt="" width={384} height={384} aria-hidden="true" />
       <article className="not-found-card effects-intro">
         <span className="not-found-corners" aria-hidden="true" />
         <p className="not-found-docket mono"><span className="status-dot" />{firm.name} · Docket 404</p>

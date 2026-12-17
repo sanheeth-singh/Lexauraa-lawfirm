@@ -1,8 +1,10 @@
 'use client';
 
 import Image from 'next/image';
+import { publicAsset } from '../lib/paths';
 import Link from 'next/link';
-import { useRef, useState } from 'react';
+import { useSearchParams } from 'next/navigation';
+import { Suspense, useEffect, useRef, useState } from 'react';
 import { practiceAreas } from '../lib/practice-areas';
 import { firm } from '../lib/site';
 import { PageEffects } from './page-effects';
@@ -47,14 +49,27 @@ function DirectoryCard({ area, index, compact = false, wide = false, onClick }) 
         <span className="directory-card-pill">Documents <span aria-hidden="true">→</span></span>
         {!compact && <span className="directory-item-count mono">{area.documents.length} items</span>}
       </span>
-      {!compact && <Image className="directory-card-art" src={`/media/practice-${area.code}.svg`} alt="" width={112} height={112} />}
+      {!compact && <Image className="directory-card-art" src={publicAsset(`/media/practice-${area.code}.svg`)} alt="" width={112} height={112} />}
     </button>
   );
 }
 
-export function PracticeDirectory({ initialArea }) {
+function PracticeAreaQuery({ setActive, setCategory, setDrawerOpen, setDraftHref }) {
+  const area = useSearchParams().get('area');
+
+  useEffect(() => {
+    setActive(practiceAreas.findIndex(({ slug }) => slug === area));
+    setCategory(0);
+    setDrawerOpen(false);
+    setDraftHref('');
+  }, [area, setActive, setCategory, setDrawerOpen, setDraftHref]);
+
+  return null;
+}
+
+export function PracticeDirectory() {
   const [category, setCategory] = useState(0);
-  const [active, setActive] = useState(() => practiceAreas.findIndex(({ slug }) => slug === initialArea));
+  const [active, setActive] = useState(-1);
   const [checks, setChecks] = useState({});
   const [mode, setMode] = useState(modes[0].label);
   const [drawerOpen, setDrawerOpen] = useState(false);
@@ -110,6 +125,9 @@ export function PracticeDirectory({ initialArea }) {
 
   return (
     <PageEffects className="practice-directory">
+      <Suspense fallback={null}>
+        <PracticeAreaQuery {...{ setActive, setCategory, setDrawerOpen, setDraftHref }} />
+      </Suspense>
       <section className="directory-section surface-paper">
         <div className="shell directory-intro effects-intro">
           <div>

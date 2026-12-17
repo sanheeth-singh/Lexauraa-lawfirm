@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { normalizePath, publicAsset } from '../lib/paths';
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useRef, useState } from 'react';
@@ -8,7 +9,7 @@ import { navigation } from '../lib/site';
 import { HomeIcon } from './home-icon';
 
 export function Header() {
-  const pathname = usePathname();
+  const pathname = normalizePath(usePathname());
   const [isOpen, setOpen] = useState(false);
   const toggle = useRef(null);
   const home = pathname === '/';
@@ -25,7 +26,7 @@ export function Header() {
     <header className="site-header home-header" onKeyDown={closeOnEscape}>
       <div className="shell header-inner">
         <Link className="brand" href={home ? '#top' : '/'} onClick={() => setOpen(false)}>
-          <Image src="/media/monogram.svg" alt="" width={28} height={28} />
+          <Image src={publicAsset('/media/monogram.svg')} alt="" width={28} height={28} />
           <span><strong>LEXAURAA</strong><small>LAW FIRM · JALNA</small></span>
         </Link>
         <button

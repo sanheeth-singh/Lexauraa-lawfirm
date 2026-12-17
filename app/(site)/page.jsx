@@ -1,4 +1,5 @@
 import Image from 'next/image';
+import { publicAsset } from '../../lib/paths';
 import Link from 'next/link';
 import { HomeIcon } from '../../components/home-icon';
 import { PageEffects } from '../../components/page-effects';
@@ -21,7 +22,7 @@ export default function HomePage() {
   return (
     <PageEffects className="home-page">
       <section className="home-hero">
-        <Image className="hero-backdrop" src="/media/hero_chambers_bg.jpg" alt="" fill sizes="100vw" preload />
+        <Image className="hero-backdrop" src={publicAsset('/media/hero_chambers_bg.jpg')} alt="" fill sizes="100vw" preload />
         <div className="shell hero-inner">
           <div className="hero-copy">
             <p className="eyebrow"><span className="status-dot" /> LEXAURAA LAW FIRM · JALNA</p>
@@ -34,8 +35,8 @@ export default function HomePage() {
             </div>
           </div>
           <div className="hero-art">
-            <Image className="hero-ring" src="/media/justice-ring.svg" alt="" width={512} height={512} preload />
-            <Image className="hero-statue" src="/media/hero_3d_justice_cutout.png" alt="Lady Justice holding scales and a sword" width={580} height={1075} sizes="(max-width: 639px) 258px, (max-width: 1023px) 311px, 370px" preload />
+            <Image className="hero-ring" src={publicAsset('/media/justice-ring.svg')} alt="" width={512} height={512} preload />
+            <Image className="hero-statue" src={publicAsset('/media/hero_3d_justice_cutout.png')} alt="Lady Justice holding scales and a sword" width={580} height={1075} sizes="(max-width: 639px) 258px, (max-width: 1023px) 311px, 370px" preload />
           </div>
         </div>
         <div className="hero-info">

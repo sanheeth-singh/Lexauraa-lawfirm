@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { publicAsset } from '../lib/paths';
 import { useEffect, useRef, useState } from 'react';
 import { consultationModes, firm } from '../lib/site';
 import { practiceAreas } from '../lib/practice-areas';
@@ -215,7 +216,7 @@ export function HomeConsultation({ children }) {
                     <span>{detail}</span><strong className="serif">{title}</strong>
                     <span className="mode-badge">{icon ? <HomeIcon name={icon} size={20} /> : <span className="status-dot" />}{badge}</span>
                   </span>
-                  <Image src={`/media/mode-0${i + 1}.svg`} alt="" width={140} height={140} />
+                  <Image src={publicAsset(`/media/mode-0${i + 1}.svg`)} alt="" width={140} height={140} />
                 </button>
               );
             })}

@@ -1,7 +1,7 @@
 /* Outlined glyphs from Google's Material Symbols, subset for the website. */
 @font-face {
   font-family: "Home Material Symbols";
-  src: url("/fonts/material-symbols-home.woff2") format("woff2");
+  src: url("../public/fonts/material-symbols-home.woff2") format("woff2");
   font-display: block;
   font-style: normal;
   font-weight: 400;

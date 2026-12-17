@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { publicAsset } from '../lib/paths';
 import Link from 'next/link';
 import { useRef, useState } from 'react';
 import { practiceAreas } from '../lib/practice-areas';
@@ -20,7 +21,7 @@ function PracticeCard({ area, active, compact, showcase, onClick }) {
       <span className="mono docket">{area.code}{showcase && ` · ${showcaseDockets[Number(area.code) - 1]}`}</span>
       <span className="practice-title">{compact ? area.shortTitle : area.title}</span>
       {showcase && <span className="practice-card-chip">View Brief <span aria-hidden="true">→</span></span>}
-      <Image src={`/media/practice-${area.code}.svg`} alt="" width={80} height={80} />
+      <Image src={publicAsset(`/media/practice-${area.code}.svg`)} alt="" width={80} height={80} />
     </button>
   );
 }
@@ -61,7 +62,7 @@ export function PracticeShowcase() {
             ))}
           </div>
           <div className="practice-brief">
-            <div className="home-brief-photo"><Image src={current.photo} alt="" fill sizes="(max-width: 1023px) 45vw, 230px" /></div>
+            <div className="home-brief-photo"><Image src={publicAsset(current.photo)} alt="" fill sizes="(max-width: 1023px) 45vw, 230px" /></div>
             <span className="home-corner-ticks" aria-hidden="true" />
             <div className="brief-copy" key={current.code}>
               <div className="home-brief-intro"><h3>{current.title}</h3><p>{current.summary}</p></div>

@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import { publicAsset } from '../lib/paths';
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { consultationSteps } from '../lib/site';
@@ -63,8 +64,8 @@ export function ConsultationProcess() {
                 <span className="step-full-label">{title}</span>
                 <span className="step-short-label">{stepLabels[index]}</span>
                 <span className="step-card-description">{description}</span>
-                <Image className="desktop-step-art" src={`/media/step-0${index + 1}.svg`} alt="" width={80} height={80} />
-                <Image className="mobile-step-art" src={`/media/badge-0${index + 1}.svg`} alt="" width={40} height={40} />
+                <Image className="desktop-step-art" src={publicAsset(`/media/step-0${index + 1}.svg`)} alt="" width={80} height={80} />
+                <Image className="mobile-step-art" src={publicAsset(`/media/badge-0${index + 1}.svg`)} alt="" width={40} height={40} />
               </button>
             ))}
           </div>
